@@ -1,0 +1,2 @@
+-keep class com.trinhduyetx.browser.** { *; }
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }

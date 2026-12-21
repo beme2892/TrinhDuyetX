@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+*.apk
+*.jks
+*.keystore
+bin/
+obj/
+*.exe
+*.dll
+.vs/
+.env
+google-services.json

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.TrinhDuyetX" parent="Theme.Material3.DayNight.NoActionBar"/>
+    <style name="Theme.TrinhDuyetX.Fullscreen" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
